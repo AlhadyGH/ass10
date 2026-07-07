@@ -1,0 +1,26 @@
+{
+  "name": "as10",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongo": "^0.1.0",
+    "mongoos": "^0.0.1-security",
+    "mongoose": "^9.7.2"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true,
+    "argon2@0.44.0": true
+  }
+}
